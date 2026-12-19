@@ -1,0 +1,38 @@
+{
+ "v": 2,
+ "what": "Lohstii crypto paper bot (BTC / ETH / SOL 15-minute markets): settled paper buys",
+ "note": "Paper (hypothetical) results. Not financial advice. Wins and losses both counted.",
+ "updated": "2026-12-26T13:57:56Z",
+ "streak": {
+  "kind": "W",
+  "n": 2
+ },
+ "week_longest": {
+  "W": 14,
+  "L": 9
+ },
+ "last10": [
+  "W",
+  "W",
+  "L",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W",
+  "W"
+ ],
+ "today": {
+  "w": 15,
+  "l": 5
+ },
+ "week": {
+  "w": 355,
+  "l": 180
+ },
+ "per_day": 76.4,
+ "week_ret_pct": 0.5,
+ "ret_basis": "ask 10 s after the buy",
+ "week_unpriced": 0
+}
